@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am an Electronics & Instrumentation Engineering sophomore at Nirma University, currently transitioning into backend engineering, cloud infrastructure, and DevOps.<br><br>My primary interest lies in building reliable, scalable, and automation-driven software systems. I approach software from a systems perspective, combining backend development with cloud-native practices such as containerization, CI/CD, and infrastructure automation.
+An aspiring ai engineer, currently transitioning into backend engineering, cloud infrastructure, and DevOps.<br><br>My primary interest lies in building reliable, scalable, and automation-driven software systems. I approach software from a systems perspective, combining backend development with cloud-native practices such as containerization, CI/CD, and infrastructure automation.
 
 
 ## 🌐 Socials:
